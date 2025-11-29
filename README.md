@@ -1,50 +1,105 @@
-# Welcome to your Expo app 👋
+# AI Chatbot
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native chat application for Istanbul travel recommendations and bookings.
 
-## Get started
+## Technologies
 
-1. Install dependencies
+- React Native with Expo
+- TypeScript
+- Expo Router
+- AsyncStorage
+- WebView
+
+## Features
+
+- Chat history saved locally
+- Product recommendations with clickable links
+- Clean component architecture
+- Dark/light theme support
+- Modern, minimal design
+- Well-organized project structure
+
+## Installation
+
+1. **Install dependencies**
 
    ```bash
    npm install
    ```
 
-2. Start the app
+2. **Setup environment variables**
+
+   Copy the example file (.env.example) and add your API key:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+   Then edit `.env` and replace the placeholder with your actual API key:
+
+   ```
+   EXPO_PUBLIC_ACCESS_KEY=your_actual_api_key_here
+   ```
+
+3. **Start the development server**
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Run on device**
+   - **iOS**: Press `i` in the terminal or scan QR code with iOS device
+   - **Android**: Press `a` in the terminal or scan QR code with Android device
+   - **Expo Go**: Download Expo Go app and scan the QR code
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+├── app/
+│   ├── index.tsx
+│   └── _layout.tsx
+├── components/chat/
+│   ├── ChatHeader.tsx
+│   ├── MessageBubble.tsx
+│   ├── MessageInput.tsx
+│   ├── MessageList.tsx
+│   ├── SurveyModal.tsx
+│   ├── WebViewModal.tsx
+│   └── types.ts
+├── hooks/
+│   ├── useChatAPI.ts
+│   ├── useChatHistory.ts
+│   └── useSession.ts
+├── config/
+│   ├── api.ts
+│   └── ui.ts
+└── assets/
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Screenshots
 
-## Learn more
+### iOS
 
-To learn more about developing your project with Expo, look at the following resources:
+<div align="center">
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+<img src="assets/images/screens/ios/IMG_4944.PNG" width="200" />
+<img src="assets/images/screens/ios/IMG_4945.PNG" width="200" />
+<img src="assets/images/screens/ios/IMG_4940.PNG" width="200" />
+<img src="assets/images/screens/ios/IMG_4941.PNG" width="200" />
+<img src="assets/images/screens/ios/IMG_4943.PNG" width="200" />
+<img src="assets/images/screens/ios/IMG_4946.PNG" width="200" />
 
-## Join the community
+</div>
 
-Join our community of developers creating universal apps.
+### Android
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+<div align="center">
+
+<img src="assets/images/screens/android/Screenshot_1764390697.png" width="200" />
+<img src="assets/images/screens/android/Screenshot_1764390707.png" width="200" />
+<img src="assets/images/screens/android/Screenshot_1764389992.png" width="200" />
+<img src="assets/images/screens/android/Screenshot_1764390012.png" width="200" />
+<img src="assets/images/screens/android/Screenshot_1764390397.png" width="200" />
+<img src="assets/images/screens/android/Screenshot_1764390432.png" width="200" />
+
+</div>
